@@ -1,12 +1,16 @@
 # 02456 Deep Learning - Project 3 (CYP Inhibition 🧬)
 
-This repository contains:
+This repository is based on the [starter code](https://github.com/khelverskovp/dtu-cyp-project) on the DTU Deep Learning project **Predicting CYP Inhibition with Molecular Foundation Models**, and contains results & experiments of fine-tuning pre-trained models to achieve better predictions, results and transferred learning.
 
-- The starter code to get started on the DTU Deep Learning project **Predicting CYP Inhibition with Molecular Foundation Models**
-- The group 46's results and experiments of fine-tuning pre-trained models to achieve better predictions, results and transferred learning.
+## Group 46
+1. Anya Helle Pritzl (S245208)
+2. Aryan Mirzazadeh (S204489)
+3. Katrzyna Rogalska (S263142)
+4. Anna Olivia DeCarle McFall (S184307)
+
+Link to project repo: https://github.com/Aryan-Mi/02456-deep-learning-cyp-project
 
 ## Initial Setup
-
 The data comes from:
 
 - [OpenADMET CYP Inhibition Blind Challenge](https://huggingface.co/spaces/openadmet/cyp-challenge)
